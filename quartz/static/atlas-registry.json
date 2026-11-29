@@ -1,6 +1,6 @@
 {
-  "version": 17,
-  "lastUpdated": "2026-11-29",
+  "version": 18,
+  "lastUpdated": "2026-11-30",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -11,7 +11,7 @@
       "question": "模型能力从哪来，应用有哪些约束？",
       "decision": "理解生成、训练、推理和模型选型",
       "color": "cyan",
-      "enabled": false,
+      "enabled": true,
       "topics": [
         {
           "id": "D1-01",
@@ -19,11 +19,42 @@
           "outcome": "画出从模型、工具到应用的关系图，说明各层承担的责任。",
           "core": true,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "llm-landscape",
+          "state": "growing",
+          "covered": ["llm-what-it-is"],
+          "plan": [
+            {
+              "k": "llm-what-it-is",
+              "t": "大模型在应用里占哪一格",
+              "lv": "core",
+              "fam": "架构定位"
+            },
+            {
+              "k": "llm-api-route",
+              "t": "托管 API：最快拿到能力的一条路",
+              "lv": "sub",
+              "fam": "托管路线"
+            },
+            {
+              "k": "llm-selfhost",
+              "t": "开源权重自部署：把模型搬进自己机房",
+              "lv": "sub",
+              "fam": "自部署路线"
+            },
+            {
+              "k": "llm-edge",
+              "t": "端侧小模型：能力装进设备里",
+              "lv": "sub",
+              "fam": "端侧路线"
+            },
+            {
+              "k": "llm-finetune",
+              "t": "微调定制：在路线上再叠加一层",
+              "lv": "sub",
+              "fam": "定制路线"
+            }
+          ]
         },
         {
           "id": "D1-02",
@@ -632,14 +663,22 @@
     }
   ],
   "launch": {
-    "enabledDomains": 1,
-    "publishedTopics": 3,
-    "publishedCards": 10,
+    "enabledDomains": 2,
+    "publishedTopics": 4,
+    "publishedCards": 11,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-11-30",
+      "title": "大模型在应用里占哪一格",
+      "domain": "d1",
+      "topic": "llm-landscape",
+      "card": "llm-what-it-is",
+      "fam": "架构定位"
+    },
     {
       "date": "2026-11-29",
       "title": "MCP 到底约定了什么",
