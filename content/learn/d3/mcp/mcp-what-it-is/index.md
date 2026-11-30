@@ -310,6 +310,6 @@ description: MCP 把「每个应用各写各的集成」变成「每边实现一
   </div>
   <nav class="ka-kp-nav">
     <a class="prev" href="learn/d3/mcp/" data-no-popover="true"><div class="kn">← 返回主题</div><div class="kt">MCP</div></a>
-    <a class="next" href="learn/d3/" data-no-popover="true"><div class="kn">知识域 →</div><div class="kt">D3 智能体工程</div></a>
+    <a class="next" href="learn/d3/mcp/mcp-negotiation/" data-no-popover="true"><div class="kn">下一篇 →</div><div class="kt">MCP 能力协商：从一次握手到每个请求自带声明</div></a>
   </nav>
 </div>

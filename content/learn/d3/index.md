@@ -14,7 +14,7 @@ description: D3 智能体工程 · 域页：怎样让智能体完成可验收的
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
     <a class="ka-topic-row" href="learn/d3/agent-modes/" data-no-popover="true"><span class="kn">D3-02</span><span class="kt">智能体运行时<small>控制权的各个旋钮、中断恢复与运行轨迹 · 1 篇知识文章</small></span><span class="ko">→</span></a>
-    <a class="ka-topic-row" href="learn/d3/mcp/" data-no-popover="true"><span class="kn">D3-05</span><span class="kt">MCP<small>协议约定了什么、安全边界在宿主手里 · 1 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d3/mcp/" data-no-popover="true"><span class="kn">D3-05</span><span class="kt">MCP<small>协议约定了什么、协商谈什么、安全边界在宿主手里 · 2 篇知识文章</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d3/skills/" data-no-popover="true"><span class="kn">D3-06</span><span class="kt">Skills 与能力封装<small>触发条件、步骤、验收与复用边界 · 8 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
