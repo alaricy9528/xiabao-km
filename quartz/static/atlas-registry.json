@@ -1,6 +1,6 @@
 {
-  "version": 19,
-  "lastUpdated": "2026-12-01",
+  "version": 20,
+  "lastUpdated": "2026-12-02",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -437,13 +437,50 @@
           "id": "D3-08",
           "name": "上下文工程与智能体记忆",
           "outcome": "区分会话状态、检索内容和持久记忆，定义写入及失效条件。",
-          "core": false,
+          "core": true,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "context-memory",
+          "state": "growing",
+          "covered": ["context-what-it-is"],
+          "plan": [
+            {
+              "k": "context-what-it-is",
+              "lv": "core",
+              "fam": "架构定位",
+              "t": "上下文工程：每一步只把该看的放进窗口"
+            },
+            {
+              "k": "context-compaction",
+              "lv": "sub",
+              "fam": "压缩",
+              "t": "上下文压缩：摘要留下的与丢掉的是什么"
+            },
+            {
+              "k": "context-offload",
+              "lv": "sub",
+              "fam": "卸载",
+              "t": "卸载到窗口外：笔记与文件当外部状态"
+            },
+            {
+              "k": "context-retrieval",
+              "lv": "sub",
+              "fam": "检索",
+              "t": "按需检索：什么时候该取、取错怎么办"
+            },
+            {
+              "k": "context-isolation",
+              "lv": "sub",
+              "fam": "隔离",
+              "t": "子代理隔离：一个窗口只背一段任务"
+            },
+            {
+              "k": "memory-vs-context",
+              "lv": "sub",
+              "fam": "记忆边界",
+              "t": "记忆与上下文：那次读入到底谁说了算"
+            }
+          ]
         },
         {
           "id": "D3-09",
@@ -672,6 +709,14 @@
   },
   "recent": [
     {
+      "date": "2026-12-02",
+      "title": "上下文工程：每一步只把该看的放进窗口",
+      "domain": "d3",
+      "topic": "context-memory",
+      "card": "context-what-it-is",
+      "fam": "架构定位"
+    },
+    {
       "date": "2026-12-01",
       "title": "MCP 能力协商：从一次握手到每个请求自带声明",
       "domain": "d3",
@@ -718,14 +763,6 @@
       "topic": "skills",
       "card": "skill-compaction",
       "fam": "上下文"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Skill 的脚本跑在谁的权限里",
-      "domain": "d3",
-      "topic": "skills",
-      "card": "skill-sandbox",
-      "fam": "权限边界"
     }
   ]
 }
