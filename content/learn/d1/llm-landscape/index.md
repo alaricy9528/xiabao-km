@@ -17,7 +17,7 @@ description: D1 AI 认知基础 · 主题 D1-01：大模型在应用架构里占
   <div class="ka-topic-block">
     <h2><span>◆</span> 知识文章</h2>
     <a class="ka-topic-row" href="learn/d1/llm-landscape/llm-what-it-is/" data-no-popover="true"><span class="kn">01</span><span class="kt">大模型在应用里占哪一格<small>架构定位、核心机制、三条路线、误读边界</small></span><span class="ko">→</span></a>
-    <a class="ka-topic-row" href="learn/d1/llm-landscape/llm-api-route/" data-no-popover="true"><span class="kn">02</span><span class="kt">托管 API：最快拿到能力的一条路<small>分工边界、计价四系数、部署属性、三组误读</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d1/llm-landscape/llm-api-route/" data-no-popover="true"><span class="kn">02</span><span class="kt">托管 API：买的是运维，付的是计价器<small>分工边界、计价四系数、部署属性、三组误读</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>

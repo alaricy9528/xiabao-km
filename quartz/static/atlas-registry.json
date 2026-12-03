@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "lastUpdated": "2026-12-03",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
@@ -710,7 +710,7 @@
   "recent": [
     {
       "date": "2026-12-03",
-      "title": "托管 API：最快拿到能力的一条路",
+      "title": "托管 API：买的是运维，付的是计价器",
       "domain": "d1",
       "topic": "llm-landscape",
       "card": "llm-api-route",

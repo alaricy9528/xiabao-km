@@ -238,6 +238,6 @@ description: 大模型是什么：一组预训练参数把「读文本、续写�
   </div>
   <nav class="ka-kp-nav">
     <a class="prev" href="learn/d1/llm-landscape/" data-no-popover="true"><div class="kn">← 返回主题</div><div class="kt">大模型全景</div></a>
-    <a class="next" href="learn/d1/llm-landscape/llm-api-route/" data-no-popover="true"><div class="kn">姐妹篇 →</div><div class="kt">托管 API：最快拿到能力的一条路</div></a>
+    <a class="next" href="learn/d1/llm-landscape/llm-api-route/" data-no-popover="true"><div class="kn">姐妹篇 →</div><div class="kt">托管 API：买的是运维，付的是计价器</div></a>
   </nav>
 </div>
