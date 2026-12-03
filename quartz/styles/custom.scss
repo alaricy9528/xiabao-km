@@ -4253,24 +4253,25 @@ body.ka-active .ka-view--topic .ka-card-head .tagrow {
 }
 /* 总览图字号档：画布按 900 宽设计，容器约 1000 宽近 1:1 显示，
    字号直接从 17~23 起，不是 640 画布那套 14 / 17.5。 */
-svg.ka-ov .ka-fnum {
+body.ka-active .ka-view--article svg.ka-ov .ka-fnum {
   font-size: 15px;
+  font-weight: 700;
   letter-spacing: 0.04em;
 }
-svg.ka-ov .ka-ftitle {
+body.ka-active .ka-view--article svg.ka-ov .ka-ftitle {
   font-size: 23px;
 }
-svg.ka-ov .ka-ftext {
+body.ka-active .ka-view--article svg.ka-ov .ka-ftext {
   font-size: 17px;
 }
-svg.ka-ov .ka-fsmall {
+body.ka-active .ka-view--article svg.ka-ov .ka-fsmall {
   font-size: 14.5px;
   letter-spacing: 0.02em;
 }
-svg.ka-ov .ka-fsay {
+body.ka-active .ka-view--article svg.ka-ov .ka-fsay {
   font-size: 29px;
 }
-svg.ka-ov .ka-fbig {
+body.ka-active .ka-view--article svg.ka-ov .ka-fbig {
   font-size: 34px;
 }
 /* 小节标题前的编号徽章，与总览图上的 01/02/03/04 对位 */
@@ -4368,4 +4369,98 @@ html.ka-zoom-lock body {
   .ka-zoom-ov .kz-tip {
     font-size: 11px;
   }
+}
+
+/* ==================================================================
+   总览图分区色（2026-12-03 用户：「感觉色彩还不够」）
+   原图四个色块共用 --ka-panel-solid（深色下是蓝黑、浅色下是白），
+   全图彩色只占十来个像素级的标签，读起来一片灰。
+   这里给 01–04 各一个主色：色块填该色预混底 + 同色描边，
+   配左侧 accent 竖条与实心 pill 编号，色块即分区，扫一眼能分块。
+   ================================================================== */
+.ka-figcard svg .ka-fz-cyan {
+  fill: color-mix(in srgb, var(--ka-cyan) 21%, var(--ka-panel-solid));
+  stroke: color-mix(in srgb, var(--ka-cyan) 62%, transparent);
+}
+.ka-figcard svg .ka-fz-green {
+  fill: color-mix(in srgb, var(--ka-green) 21%, var(--ka-panel-solid));
+  stroke: color-mix(in srgb, var(--ka-green) 62%, transparent);
+}
+.ka-figcard svg .ka-fz-amber {
+  fill: color-mix(in srgb, var(--ka-amber) 22%, var(--ka-panel-solid));
+  stroke: color-mix(in srgb, var(--ka-amber) 62%, transparent);
+}
+.ka-figcard svg .ka-fz-violet {
+  fill: color-mix(in srgb, var(--ka-violet) 22%, var(--ka-panel-solid));
+  stroke: color-mix(in srgb, var(--ka-violet) 62%, transparent);
+}
+.ka-figcard svg .ka-fz-rose {
+  fill: color-mix(in srgb, var(--ka-rose) 21%, var(--ka-panel-solid));
+  stroke: color-mix(in srgb, var(--ka-rose) 62%, transparent);
+}
+/* accent 竖条：贴色块左内缘，不加描边 */
+.ka-figcard svg .ka-fbar {
+  stroke: none;
+}
+.ka-figcard svg .ka-fbar-cyan {
+  fill: var(--ka-cyan);
+}
+.ka-figcard svg .ka-fbar-green {
+  fill: var(--ka-green);
+}
+.ka-figcard svg .ka-fbar-amber {
+  fill: var(--ka-amber);
+}
+.ka-figcard svg .ka-fbar-violet {
+  fill: var(--ka-violet);
+}
+.ka-figcard svg .ka-fbar-rose {
+  fill: var(--ka-rose);
+}
+/* 实心 pill 编号：字仍走 fnum 字号，底色靠 .ka-fpill 背景 rect 承托 */
+.ka-figcard svg .ka-fpill {
+  stroke: none;
+  opacity: 0.94;
+}
+.ka-figcard svg .ka-fpill-cyan {
+  fill: var(--ka-cyan);
+}
+.ka-figcard svg .ka-fpill-green {
+  fill: var(--ka-green);
+}
+.ka-figcard svg .ka-fpill-amber {
+  fill: var(--ka-amber);
+}
+.ka-figcard svg .ka-fpill-violet {
+  fill: var(--ka-violet);
+}
+.ka-figcard svg .ka-fpill-rose {
+  fill: var(--ka-rose);
+}
+/* pill 里的字反色 */
+.ka-figcard svg .ka-fnum-onpill {
+  fill: var(--ka-bg);
+  font-weight: 700;
+}
+
+/* 彩底上的次要文字：比 --ka-muted 亮/深一档，压在分区色上仍可读 */
+body.ka-active {
+  --ka-onfill: #cbd9f0;
+}
+:root[saved-theme="light"] body.ka-active {
+  --ka-onfill: #1c2b49;
+}
+/* 只描边不填色：给「裁挪取隔」这类大字本身即为色彩的分区用，
+   底色退回中性，避免字与底同色看不清 */
+.ka-figcard svg .ka-fzline-cyan {
+  stroke: color-mix(in srgb, var(--ka-cyan) 62%, transparent);
+}
+.ka-figcard svg .ka-fzline-green {
+  stroke: color-mix(in srgb, var(--ka-green) 62%, transparent);
+}
+.ka-figcard svg .ka-fzline-amber {
+  stroke: color-mix(in srgb, var(--ka-amber) 62%, transparent);
+}
+.ka-figcard svg .ka-fzline-violet {
+  stroke: color-mix(in srgb, var(--ka-violet) 62%, transparent);
 }
