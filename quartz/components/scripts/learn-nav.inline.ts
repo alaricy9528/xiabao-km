@@ -472,12 +472,82 @@ async function sync(): Promise<void> {
   }
 }
 
+function initFigureZoom() {
+  const cards = document.querySelectorAll<HTMLElement>(".ka-figcard[data-zoom]")
+  cards.forEach((card) => {
+    if (card.dataset.zoomBound === "1") return
+    card.dataset.zoomBound = "1"
+    card.setAttribute("role", "button")
+    card.setAttribute("tabindex", "0")
+    const open = () => {
+      const svgs = Array.from(card.querySelectorAll<SVGSVGElement>("svg"))
+      const shown = svgs.find((s) => s.getClientRects().length > 0) || svgs[0]
+      if (shown) openZoom(shown)
+    }
+    card.addEventListener("click", (ev) => {
+      if ((ev.target as HTMLElement).closest("a")) return
+      open()
+    })
+    card.addEventListener("keydown", (ev) => {
+      if (ev.key === "Enter" || ev.key === " ") {
+        ev.preventDefault()
+        open()
+      }
+    })
+  })
+}
+
+function closeZoom() {
+  const ov = document.querySelector(".ka-zoom-ov")
+  if (!ov) return
+  ov.remove()
+  document.documentElement.classList.remove("ka-zoom-lock")
+}
+
+function openZoom(svg: SVGSVGElement) {
+  closeZoom()
+  const ov = document.createElement("div")
+  ov.className = "ka-zoom-ov"
+  ov.setAttribute("role", "dialog")
+  ov.setAttribute("aria-modal", "true")
+  const stage = document.createElement("div")
+  stage.className = "kz-stage"
+  const clone = svg.cloneNode(true) as SVGSVGElement
+  clone.removeAttribute("style")
+  stage.appendChild(clone)
+  const close = document.createElement("button")
+  close.type = "button"
+  close.className = "kz-x"
+  close.setAttribute("aria-label", "关闭")
+  close.textContent = "×"
+  const tip = document.createElement("div")
+  tip.className = "kz-tip"
+  tip.textContent = "点空白处关闭 · 手机可左右拖动看全图"
+  ov.appendChild(stage)
+  ov.appendChild(close)
+  ov.appendChild(tip)
+  ov.addEventListener("click", (ev) => {
+    if (ev.target === ov) closeZoom()
+  })
+  close.addEventListener("click", (ev) => {
+    ev.stopPropagation()
+    closeZoom()
+  })
+  document.body.appendChild(ov)
+  document.documentElement.classList.add("ka-zoom-lock")
+}
+
 if (!shellWindow.__kaShellRuntime) {
   shellWindow.__kaShellRuntime = true
+
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key === "Escape") closeZoom()
+  })
 
   let observer: MutationObserver | undefined
   const start = () => {
     void sync()
+    initFigureZoom()
     observer?.disconnect()
     const target = document.querySelector<HTMLElement>(".explorer-content")
     if (target) {

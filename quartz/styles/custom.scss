@@ -4226,3 +4226,146 @@ body.ka-active .ka-view--topic .ka-card-head .tagrow {
   gap: 8px;
   margin-bottom: 14px;
 }
+
+/* ==================================================================
+   知识文章 · 一图总览 + 点击放大（2026-12-03）
+   用户反馈：几篇看下来「千篇一律」，四张图 + 四段说明的节奏太像；
+   要的是一张图把整篇装下、能点开放大，后面只跟短说明。
+   于是在 article 层加「总览图卡」（data-zoom）+ 全屏浮层。
+   ================================================================== */
+.ka-figcard--zoom {
+  cursor: zoom-in;
+}
+.ka-figcard--zoom:hover {
+  border-color: color-mix(in srgb, var(--ka-cyan) 42%, var(--ka-line));
+}
+.ka-figcard--zoom .fhead .zhint {
+  margin-left: auto;
+  padding: 2px 8px;
+  border: 1px solid color-mix(in srgb, var(--ka-cyan) 34%, transparent);
+  border-radius: 6px;
+  color: var(--ka-cyan);
+  font-size: 10.5px;
+  letter-spacing: 0.04em;
+}
+.ka-figcard--zoom .fhead .sig {
+  box-shadow: 0 0 10px var(--ka-cyan);
+}
+/* 总览图字号档：画布按 900 宽设计，容器约 1000 宽近 1:1 显示，
+   字号直接从 17~23 起，不是 640 画布那套 14 / 17.5。 */
+svg.ka-ov .ka-fnum {
+  font-size: 15px;
+  letter-spacing: 0.04em;
+}
+svg.ka-ov .ka-ftitle {
+  font-size: 23px;
+}
+svg.ka-ov .ka-ftext {
+  font-size: 17px;
+}
+svg.ka-ov .ka-fsmall {
+  font-size: 14.5px;
+  letter-spacing: 0.02em;
+}
+svg.ka-ov .ka-fsay {
+  font-size: 29px;
+}
+svg.ka-ov .ka-fbig {
+  font-size: 34px;
+}
+/* 小节标题前的编号徽章，与总览图上的 01/02/03/04 对位 */
+body.ka-active .ka-view--article .ka-art-h2 .pk {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 1px 8px 2px;
+  border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--ka-cyan) 42%, transparent);
+  background: color-mix(in srgb, var(--ka-cyan) 15%, transparent);
+  color: var(--ka-cyan);
+  font-family: var(--ka-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  vertical-align: 3px;
+}
+/* 放大浮层 */
+html.ka-zoom-lock,
+html.ka-zoom-lock body {
+  overflow: hidden;
+}
+.ka-zoom-ov {
+  position: fixed;
+  inset: 0;
+  z-index: 9000;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 24px 20px;
+  overflow: auto;
+  background: rgba(6, 13, 24, 0.93);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+.ka-zoom-ov .kz-stage {
+  width: min(100%, 1240px);
+  flex: 0 0 auto;
+  margin: auto;
+  border: 1px solid var(--ka-line-strong);
+  border-radius: 16px;
+  background: var(--ka-panel-solid);
+  overflow: hidden;
+}
+.ka-zoom-ov .kz-stage svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ka-zoom-ov .kz-x {
+  position: fixed;
+  top: 16px;
+  right: 18px;
+  z-index: 9002;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--ka-line-strong);
+  border-radius: 50%;
+  background: var(--ka-panel);
+  color: var(--ka-text);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+}
+.ka-zoom-ov .kz-x:hover {
+  border-color: var(--ka-cyan);
+  color: var(--ka-cyan);
+}
+.ka-zoom-ov .kz-tip {
+  position: fixed;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  z-index: 9001;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--ka-line);
+  background: color-mix(in srgb, var(--ka-panel) 88%, transparent);
+  color: var(--ka-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+@media (max-width: 800px) {
+  .ka-zoom-ov {
+    padding: 10px;
+    justify-content: flex-start;
+  }
+  .ka-zoom-ov .kz-stage {
+    width: 1060px;
+    max-width: none;
+    margin: 0;
+  }
+  .ka-zoom-ov .kz-tip {
+    font-size: 11px;
+  }
+}
