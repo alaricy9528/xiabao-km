@@ -1,7 +1,7 @@
 ---
 title: 知识星图 · 学习目录
 publish: true
-description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规划主题、图文并重的知识文章。当前开通 D1-01 大模型全景、D3-01 智能体架构与执行循环、D3-02 智能体运行时、D3-05 MCP、D3-06 Skills 与能力封装、D3-08 上下文工程与智能体记忆，其余域主题仍在规划中。
+description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规划主题、图文并重的知识文章。当前开通 D1-01 大模型全景、D3-01 智能体架构与执行循环、D3-02 智能体运行时、D3-05 MCP、D3-06 Skills 与能力封装、D3-08 上下文工程与智能体记忆、D4-02 工作流与智能流程自动化，其余主题仍在规划中。
 ---
 
 <div class="ai-learn ai-learn--map ka-view ka-view--overview">
@@ -39,11 +39,12 @@ description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规
       <h3>智能体工程</h3><p>让智能体完成可验收的任务：任务状态、上下文、能力与工具调用。首发试点域。</p>
       <div class="dfoot"><span>13 篇 · 5/10 主题</span><div class="ka-bar"><i style="width:50%"></i></div></div>
     </div>
-    <div class="ka-dcard grow" style="--ka-dc: var(--ka-amber)">
-      <span class="grow-tag">PLANNED</span><div class="dnum">D4 / 04</div>
+    <div class="ka-dcard" style="--ka-dc: var(--ka-amber)">
+      <a class="ka-dcard-hit" href="learn/d4/" aria-label="进入 AI 工程与平台域" data-no-popover="true"></a>
+      <div class="dnum">D4 / 04</div>
       <div class="dico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 5-3.5 7-8 8-4.5-1-8-3-8-8V7z"></path></svg></div>
       <h3>AI 工程与平台</h3><p>把能力接入业务、上线与持续运行：集成、编排、发布与运维。</p>
-      <div class="dfoot"><span>8 主题 · 规划中</span><div class="ka-bar"><i style="width:8%"></i></div></div>
+      <div class="dfoot"><span>1 篇 · 1/8 主题</span><div class="ka-bar"><i style="width:12.5%"></i></div></div>
     </div>
     <div class="ka-dcard grow" style="--ka-dc: var(--ka-rot)">
       <span class="grow-tag">PLANNED</span><div class="dnum">D5 / 05</div>
