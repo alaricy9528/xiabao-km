@@ -247,6 +247,6 @@ description: 托管 API 买到的不是模型，是模型外面那层运维与�
   </div>
   <nav class="ka-kp-nav">
     <a class="prev" href="learn/d1/llm-landscape/" data-no-popover="true"><div class="kn">← 返回主题</div><div class="kt">大模型全景</div></a>
-    <a class="next" href="learn/d1/llm-landscape/llm-what-it-is/" data-no-popover="true"><div class="kn">姐妹篇 →</div><div class="kt">大模型在应用里占哪一格</div></a>
+    <a class="next" href="learn/d1/llm-landscape/llm-selfhost/" data-no-popover="true"><div class="kn">对照 →</div><div class="kt">开源权重自部署：把模型搬进自己机房</div></a>
   </nav>
 </div>
