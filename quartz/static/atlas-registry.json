@@ -1,6 +1,6 @@
 {
-  "version": 25,
-  "lastUpdated": "2026-12-05",
+  "version": 26,
+  "lastUpdated": "2026-12-06",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -696,7 +696,7 @@
       "question": "哪些风险需要约束，谁负责，怎样留证？",
       "decision": "定义权限、数据边界、上线和审计要求",
       "color": "rot",
-      "enabled": false,
+      "enabled": true,
       "topics": [
         {
           "id": "D5-01",
@@ -729,10 +729,41 @@
           "core": true,
           "pilot": false,
           "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "slug": "permission-audit",
+          "state": "growing",
+          "covered": ["authorize-gate-evidence"],
+          "plan": [
+            {
+              "k": "authorize-gate-evidence",
+              "t": "授权、闸门、证据：把 agent 的动作分成三段时间",
+              "lv": "core",
+              "fam": "治理定位"
+            },
+            {
+              "k": "permission-least-privilege",
+              "t": "最小权限怎么落到 agent 身份上",
+              "lv": "sub",
+              "fam": "事前授权"
+            },
+            {
+              "k": "approval-gating",
+              "t": "人工闸门：按可逆程度分级",
+              "lv": "sub",
+              "fam": "事中闸门"
+            },
+            {
+              "k": "audit-killswitch",
+              "t": "急停与撤销：把动作停在中途",
+              "lv": "sub",
+              "fam": "中止能力"
+            },
+            {
+              "k": "action-evidence",
+              "t": "动作证据：别人能不能拼回一条",
+              "lv": "sub",
+              "fam": "事后取证"
+            }
+          ]
         },
         {
           "id": "D5-04",
@@ -774,14 +805,22 @@
     }
   ],
   "launch": {
-    "enabledDomains": 3,
-    "publishedTopics": 7,
-    "publishedCards": 17,
+    "enabledDomains": 4,
+    "publishedTopics": 8,
+    "publishedCards": 18,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-06",
+      "title": "授权、闸门、证据：把 agent 的动作分成三段时间",
+      "domain": "d5",
+      "topic": "permission-audit",
+      "card": "authorize-gate-evidence",
+      "fam": "治理定位"
+    },
     {
       "date": "2026-12-05",
       "title": "开源权重自部署：把模型搬进自己机房",
