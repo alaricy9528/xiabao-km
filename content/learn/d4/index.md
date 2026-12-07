@@ -13,7 +13,7 @@ description: D4 AI 工程与平台 · 域页：怎样把能力接入业务、上
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
-    <a class="ka-topic-row" href="learn/d4/workflow/" data-no-popover="true"><span class="kn">D4-02</span><span class="kt">工作流与智能流程自动化<small>流程与判断的分工、三种摆法、交界契约 · 1 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d4/workflow/" data-no-popover="true"><span class="kn">D4-02</span><span class="kt">工作流与智能流程自动化<small>流程与判断的分工、三种摆法、交界契约 · 2 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>·</span> 规划主题</h2>

@@ -1,6 +1,6 @@
 {
-  "version": 26,
-  "lastUpdated": "2026-12-06",
+  "version": 27,
+  "lastUpdated": "2026-12-07",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -575,7 +575,7 @@
           "enabled": true,
           "slug": "workflow",
           "state": "growing",
-          "covered": ["workflow-model-step"],
+          "covered": ["workflow-model-step", "workflow-exception-branch"],
           "plan": [
             {
               "k": "workflow-model-step",
@@ -807,12 +807,20 @@
   "launch": {
     "enabledDomains": 4,
     "publishedTopics": 8,
-    "publishedCards": 18,
+    "publishedCards": 19,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-07",
+      "title": "异常分支：流程里给「不确定」留一条路",
+      "domain": "d4",
+      "topic": "workflow",
+      "card": "workflow-exception-branch",
+      "fam": "异常处理"
+    },
     {
       "date": "2026-12-06",
       "title": "授权、闸门、证据：把 agent 的动作分成三段时间",
@@ -892,14 +900,6 @@
       "topic": "skills",
       "card": "skill-update",
       "fam": "更新"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "一个 Skill 怎么装到别人的 Agent 里",
-      "domain": "d3",
-      "topic": "skills",
-      "card": "skill-sharing",
-      "fam": "分发"
     }
   ]
 }

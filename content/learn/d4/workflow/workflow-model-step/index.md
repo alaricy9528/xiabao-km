@@ -96,6 +96,6 @@ description: 一张图看懂智能流程自动化：流程引擎管顺序、状�
   </div>
   <nav class="ka-kp-nav">
     <a class="prev" href="learn/d4/workflow/" data-no-popover="true"><div class="kn">← 返回主题</div><div class="kt">工作流与智能流程自动化</div></a>
-    <a class="next" href="learn/d3/harness/" data-no-popover="true"><div class="kn">相关 →</div><div class="kt">Harness 工程：模型之外那层</div></a>
+    <a class="next" href="learn/d4/workflow/workflow-exception-branch/" data-no-popover="true"><div class="kn">对照 →</div><div class="kt">异常分支：流程里给「不确定」留一条路</div></a>
   </nav>
 </div>

@@ -1,7 +1,7 @@
 ---
 title: 工作流与智能流程自动化 · D4-02
 publish: true
-description: D4 AI 工程与平台 · 主题 D4-02：流程引擎管顺序、状态、超时与补偿，模型只补「这一步该怎么判」那一格；三种摆法看谁决定下一步，交界处靠结构化输出、校验与人工闸门交接。1 篇知识文章。
+description: D4 AI 工程与平台 · 主题 D4-02：流程引擎管顺序、状态、超时与补偿，模型只补「这一步该怎么判」那一格；三种摆法看谁决定下一步，交界处靠结构化输出、校验与人工闸门交接。2 篇知识文章。
 ---
 
 <div class="ai-learn ka-view ka-view--topic">
@@ -9,7 +9,7 @@ description: D4 AI 工程与平台 · 主题 D4-02：流程引擎管顺序、状
   <div class="ka-card-head">
     <div class="tagrow">
       <span class="ka-tag" style="--ka-dc: var(--ka-amber)">D4-02 · 主题</span>
-      <span class="ka-tag plain">1 篇知识文章</span>
+      <span class="ka-tag plain">2 篇知识文章</span>
     </div>
     <h1>工作流与智能流程自动化</h1>
     <p class="lede">学完能<em>说清模型该放在流程的哪一格</em>：流程引擎管什么、三种摆法的差别在谁握路径、交界处靠什么交接，以及把智能流程自动化当「上 AI」看的三个误读。</p>
@@ -17,6 +17,7 @@ description: D4 AI 工程与平台 · 主题 D4-02：流程引擎管顺序、状
   <div class="ka-topic-block">
     <h2><span>◆</span> 知识文章</h2>
     <a class="ka-topic-row" href="learn/d4/workflow/workflow-model-step/" data-no-popover="true"><span class="kn">01</span><span class="kt">智能流程自动化：模型只占流程里的一格<small>流程与判断的分工、三种摆法、交界契约、三组误读</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d4/workflow/workflow-exception-branch/" data-no-popover="true"><span class="kn">02</span><span class="kt">异常分支：流程里给「不确定」留一条路<small>第三态、三条去向、分支携带的四项、三组误读</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>
