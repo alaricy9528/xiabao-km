@@ -1,19 +1,19 @@
 ---
 title: D2 知识工程
 publish: true
-description: D2 知识工程 · 域页：怎样把资料加工成可检索、可维护、能追溯的知识？9 个主题，当前暂无已发布内容。
+description: D2 知识工程 · 域页：怎样把资料加工成可检索、可维护、能追溯的知识？9 个主题，已开通 D2-04 知识加工与消费链路。
 ---
 
 <div class="ai-learn ka-view ka-view--domain">
   <div class="ka-kp-crumb"><span>知识星图</span> / <span>D2 知识工程</span></div>
   <div class="ka-card-head">
-    <div class="tagrow"><span class="ka-tag" style="--ka-dc: var(--ka-violet)">D2 · 规划中</span><span class="ka-tag plain">0 / 9 主题已发布</span></div>
+    <div class="tagrow"><span class="ka-tag" style="--ka-dc: var(--ka-violet)">D2 · 已开通</span><span class="ka-tag plain">1 / 9 主题已发布</span></div>
     <h1>知识工程</h1>
     <p class="lede">核心问题：<em>怎样把资料加工成可检索、可维护、能追溯的知识？</em>本域负责组织知识、控制质量、定义检索验收。</p>
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
-    <p class="ka-topic-note">本域暂无已发布主题，下面九个主题按规划顺序排队。</p>
+    <a class="ka-topic-row" href="learn/d2/knowledge-pipeline/" data-no-popover="true"><span class="kn">D2-04</span><span class="kt">知识加工与消费链路<small>四格产物、三种形态的边界、谁发起取数 · 1 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>·</span> 规划主题</h2>
@@ -21,7 +21,6 @@ description: D2 知识工程 · 域页：怎样把资料加工成可检索、可
       <span class="ka-plan">D2-01 知识资产运营</span>
       <span class="ka-plan">D2-02 知识本体与类型化关系</span>
       <span class="ka-plan">D2-03 知识表示与索引设计</span>
-      <span class="ka-plan core">D2-04 知识加工与消费链路</span>
       <span class="ka-plan core">D2-05 知识召回与 RAG</span>
       <span class="ka-plan">D2-06 元数据、标签与主题索引</span>
       <span class="ka-plan">D2-07 个人知识库</span>
