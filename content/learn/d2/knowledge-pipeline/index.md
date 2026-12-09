@@ -20,7 +20,7 @@ description: D2 知识工程 · 主题 D2-04：加工形态决定下游能被问
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>
-    <p class="ka-topic-note"><b>先学</b> · <a href="learn/d1/llm-landscape/" data-no-popover="true">D1-01 大模型全景</a>——先知道模型读得进多少、读不出什么。<br><b>延伸</b> · <a href="learn/d2/" data-no-popover="true">D2 知识工程</a>——召回怎么算、怎么验收，归 D2-05；本主题只讲形态与链路。<br><b>风险</b> · <a href="learn/d5/" data-no-popover="true">D5 AI 治理与安全</a>——资料的可见范围与权限，决定哪一格能对谁开放。</p>
+    <p class="ka-topic-note"><b>先学</b> · <a href="learn/d1/llm-landscape/" data-no-popover="true">D1-01 大模型全景</a>——先知道模型读得进多少、读不出什么。<br><b>延伸</b> · <a href="learn/d2/recall/" data-no-popover="true">D2-05 知识召回与 RAG</a>——排名怎么算、命中怎么验收，归那个主题；本主题只讲形态与链路。<br><b>风险</b> · <a href="learn/d5/" data-no-popover="true">D5 AI 治理与安全</a>——资料的可见范围与权限，决定哪一格能对谁开放。</p>
   </div>
   <div class="ka-topic-block">
     <h2><span>◈</span> 主题边界</h2>

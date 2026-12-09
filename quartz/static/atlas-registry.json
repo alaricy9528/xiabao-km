@@ -1,6 +1,6 @@
 {
-  "version": 29,
-  "lastUpdated": "2026-12-09",
+  "version": 30,
+  "lastUpdated": "2026-12-10",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -194,11 +194,42 @@
           "outcome": "建立小型检索样本，区分召回遗漏、排序靠后和生成引用问题。",
           "core": true,
           "pilot": true,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "recall",
+          "state": "growing",
+          "covered": ["recall-ceiling"],
+          "plan": [
+            {
+              "k": "recall-ceiling",
+              "t": "召回与生成的分工：答错先分上游缺失与排序失误",
+              "lv": "core",
+              "fam": "召回定位"
+            },
+            {
+              "k": "sparse-dense-hybrid",
+              "t": "稀疏、稠密与混合召回：问法形态决定用哪路",
+              "lv": "sub",
+              "fam": "召回类型"
+            },
+            {
+              "k": "two-stage-rerank",
+              "t": "两段式：召回做宽、重排做窄的成本依据",
+              "lv": "sub",
+              "fam": "排序"
+            },
+            {
+              "k": "query-rewrite",
+              "t": "查询改写与多路合并：把问句变成可检索形态",
+              "lv": "sub",
+              "fam": "查询侧"
+            },
+            {
+              "k": "recall-eval",
+              "t": "召回评测：先量命中率与排序位置，再谈答案",
+              "lv": "sub",
+              "fam": "评测"
+            }
+          ]
         },
         {
           "id": "D2-06",
@@ -831,13 +862,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 9,
-    "publishedCards": 21,
+    "publishedTopics": 10,
+    "publishedCards": 22,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-10",
+      "title": "知识召回：答不对，往往在取回那一步就错了",
+      "domain": "d2",
+      "topic": "recall",
+      "card": "recall-ceiling",
+      "fam": "召回定位"
+    },
     {
       "date": "2026-12-09",
       "title": "端侧路线：哪一段推理值得装进设备",
@@ -893,14 +932,6 @@
       "topic": "harness",
       "card": "harness-what-it-is",
       "fam": "架构定位"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "托管 API：买的是运维，付的是计价器",
-      "domain": "d1",
-      "topic": "llm-landscape",
-      "card": "llm-api-route",
-      "fam": "托管路线"
     }
   ]
 }
