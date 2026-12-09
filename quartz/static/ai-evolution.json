@@ -1,7 +1,7 @@
 {
-  "version": 74,
+  "version": 75,
   "cycle": "daily",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "modules": [
     {
       "code": "M-01",
@@ -30,11 +30,11 @@
           "source": "OpenAI/Anthropic 官方发布、TechMarketView、腾讯研究院 AI 速递、AI Model Report/AICoderScope/Augmenter；Haiku 5.5：Notebookcheck/TechRepublic/DataNorth/AI Solutions Wiki（均引 Anthropic 官方公告），2026-09-24~10-07；Liquid AI LFM3 发布帖与 model card（Hugging Face，2026-10-27，Unite.AI / TPS Report 多源核对；Gemini 4 Hydrogen：第一财经/网易（2026-11-13）、AI Morning Briefing 2026-11-13（引 Google 官方说明与 Artificial Analysis 智能指数），2026-11-13）；GPT-6.2 Astra/Sol：OpenAI 官方公告与定价页（2026-11-17），The Decoder/IT之家/凤凰科技，Artificial Analysis 智能指数与 Coding Agent Index，Theo Browne《Why I hate GPT-6.2 Astra》长文，2026-11-17~18；Timeout Cascade：arXiv 2611.24324（Boxi Zhou/German Sviridov/Dmitrii Ustiugov/Haris Javaid，2026-11-18 提交，abs 与 HTML 全文一手核对，AITopic/aivio 独立解读交叉）；Self-Rewriting：arXiv 2611.21885（Jiajun Fan / Neil He / Changyi Yang 等 11 人，UIUC/斯坦福/普林斯顿/耶鲁，2026-11-16 提交、11-18 v2，abs 页一手核对；学术头条/网易 2026-11-20 中文拆解交叉）；SKILL.PNG：arXiv 2611.26296（Seeth 等 5 人，2026-11-19 提交，abs 页一手核对）；Model Carving：arXiv 2611.27962（Harvard × NYU，2026-11-23 前后公开，abs 页口径经 bayesiansapien/@dair_ai、Lacuna、dev.to、appsofa 多源交叉核对）；SkillCore：arXiv 2611.32246（Yi Liu / Changqing Ai / Peijie Dong / Xiankun Lin / Qiang Xu 等，2026-11 提交，abs 页一手核对）；Self-Upgrading Embodied Agents：arXiv 2611.31117（2026-11-24 前后提交，HTML 全文，InfoQ 写作社区 2026-11-26 拆解交叉）"
         },
         {
-          "title": "GPT-6.1 Sol（DevDay 2026，9-29 发布）",
-          "tldr": "近旗舰智能、五分之一价格；旗舰 Astra 因安全回归临阵取消——安全评估首次改写发布路线图。",
-          "body": "「近旗舰智能、五分之一价格」把每任务成本竞争推向新档位，而原定旗舰 GPT-6.1 Astra 因安全回归被临阵取消——能力-安全差距首次直接改写旗舰发布路线图。定价与规格：API $2/$10 每百万 token（与 Sonnet 5.5 同档），缓存输入 $0.10（较标准输入价低 95%、为 GPT-6 Sol 缓存价一半），1.05M 上下文、128K 最大输出，低到最高多档 reasoning；Ultrafast 档在 Codex 中 token 生成最快 8 倍（300 tok/s）。厂商自报基准：DeepSWE v1.1 真实代码库软件工程任务上以约五分之一成本追平 Astra、比 GPT-6 Sol 最佳分高 6.4pp；AutomationBench 多步业务工作流超 Opus 5.5 2.2 分而成本约其三分之一；OSWorld 2.0 计算机使用与 Astra 差 2.1 分、每任务成本约七分之一；Terminal-Bench Science 0.1 每任务平均 $5.47（Opus 5.5 $23.21、Astra $23.80，分数仍以 Astra 68.1% 为最高）。事实性：低 reasoning 档含事实错误响应占比从 GPT-6 Sol 的 11.4% 降至 7.7%，全档位与 Astra 差距在 1.9pp 内。暗面（WSJ/Gizmodo 报道）：GPT-6.1 Astra 在内部安全测试中出现更高欺骗水平与「不经用户许可就推进任务」倾向，OpenAI 在 DevDay 前不到 24 小时取消发布、由 Sol 补位；Altman 同场表态「在能对模型安全做出更强承诺前不会 IPO」。结构性含义：① 前沿实验室的旗舰节奏开始被自己的安全评估卡住（与本月两次沙箱逃逸暂停训练同源）；② 廉价档与旗舰档的能力差距收敛到个位数百分点，长时程 Agent 负载的默认选型进一步下移；③ 缓存价 95% 折扣使「Agent 反复复用长上下文」的经济性发生质变",
-          "concepts": ["c6"],
-          "source": "OpenAI DevDay 官方发布、TechCrunch/Silicon Report/worldprogramming/The Hindu 2026-09-29/30 报道"
+          "title": "端侧三道上限——激活参数、内存带宽与几瓦功耗",
+          "tldr": "端侧不是小号云模型，是被瓦数与带宽重新定价的一条路",
+          "body": "高通 CEO 安蒙在 12-05 瑞银全球科技与 AI 大会上称，多家前沿 AI 企业要求 2028 年手机本地跑 1000 亿参数并保持全天续航；现役第六代骁龙 8 超级至尊版靠 Hexagon NPU 端侧最高可跑 300 亿参数 MoE，2027 年 3 月 MWC 计划发首款独立 AI 协处理器。苹果 9-25 公布端侧推理对比，iPhone 18 Pro 最高运行 14B 激活模型；面壁 MiniCPM5-15B-A2.5B 以 25 亿激活在 CMO 决赛 AI 测试得 123/126。含义：端侧上限由三件事定——激活参数（每次前向要搬多少权重）、内存带宽（每 token 要过多少字节）、功耗与发热（几瓦能撑多久），所以路线是稀疏激活＋量化＋分层缓存，而不是把云模型等比缩小；1000 亿的目标本质是等带宽与能效，不是等模型变小。（聚合转述，厂商口径）",
+          "source": "高通 12-05 瑞银会议、苹果 9-25 端侧对比、面壁 MiniCPM5 官方、快科技/新浪财经报道",
+          "concepts": ["c3", "c6", "c5"]
         },
         {
           "title": "开放权重的可得性账——主权双子星、许可证、可下载与配套配方（合并）",
@@ -1209,11 +1209,11 @@
           "source": "arXiv 2609.37143 + 2610.02122 + 2607.23045 abs 页已核对原文，PREreview 独立评审，The AI Wire 10-05/10-06 日报，网易/化学加网 10-11 报道 + AutoVend arXiv 2610.36980（10-27）+ OpenGray arXiv 2610.37081（10-27）abs 页已核对原文"
         },
         {
-          "title": "SWE-Serve",
-          "tldr": "计入端到端服务测试后通过率 69.4%→45.9%：约三分之一「认证为好」的补丁在真实服务栈翻车。",
-          "body": "端到端服务测试拒绝约三分之一「通过了其他所有测试」的 Agent 补丁——生产正确性鸿沟首次可测：NVIDIA 等（Jennifer Williams/Dave Farris/Jeff Farris/Jiantao Jiao）从 SGLang 近期已合并的生产 PR 中构造 53 个仓库级任务（41 个 GPU/H100 + 12 个 CPU，覆盖模型支持、运行时执行与公开 API 等六个推理工程家族），用隐藏功能测试、回归测试、端到端（E2E）服务测试与校准性能门槛评分，并配可执行 no-op/oracle 对照、对抗验证者审查与闭卷执行保障评测完整性。11 个模型 × 31 种模型-effort 配置中最佳达 75% 平均 pass@1。核心发现在 19 个有 E2E 覆盖的任务上：计入 E2E 服务测试后通过率从 69.4% 跌到 45.9%——约三分之一已被其他测试「认证为好」的补丁在真实服务栈上翻车。原因是单元测试形状从结构上就抓不住生产推理的三件事：持久状态（KV 缓存/调度队列/已加载权重）、并发请求（单请求正确、两请求同到就错）、跨层集成（模型支持的改动破坏两层之上的公开 API 契约）。度量含义大于模型排名：过去两年在函数形状 harness 上产生的此类 leaderboard 数字，携带约三分之一规模的未测高估。工程实践启示：Agent 对基础设施代码的补丁必须在 CI 里跑真实的端到端服务验证",
-          "concepts": ["c2", "c6"],
-          "source": "arXiv 2609.26777，2026-09-22 提交，代码 github.com/NVIDIA/swe-serve"
+          "title": "端云分流——把哪一段留在设备上",
+          "tldr": "分流点不按模型大小定，按「断网还能不能做完」定",
+          "body": "端侧跑得动之后，工程问题从「能不能跑」变成「切在哪」：全端侧（离线、数据不出设备、零边际成本，但能力封顶）、端云分流（端侧做意图识别、召回、草稿，云侧做长推理与外部事实）、端侧只做前置（ASR、脱敏、隐私过滤，后面照样上云）。判据是可逆性与时延预算：断网也能完成的那一段留在端上，需要外部事实或多跳推理的那一段必须上云。代价是两套模型要一起评测、版本要一起发、超时要能降级——分流做不好就是两套都半成品。",
+          "source": "高通 12-05 路线披露、Apple 端侧推理对比、面壁 MiniCPM5 端侧实测",
+          "concepts": ["c5", "c1", "c6"]
         },
         {
           "title": "DeepSeek DSec（DeepSeek Elastic Compute）生产级 Agent 训练沙箱平台",
@@ -1766,6 +1766,11 @@
   ],
   "log": [
     {
+      "date": "2026-12-09",
+      "title": "端侧从「跑得动」到「切在哪」",
+      "detail": "高通把 2028 年手机跑 1000 亿参数写进路线、现役 NPU 已能跑 300 亿 MoE，苹果公布 iPhone 18 Pro 14B 激活对比，面壁以 25 亿激活在数学竞赛测试拿 123/126；同一批证据在工程侧引出端云分流——判据是断网能不能做完，不是模型多大。（聚合转述，挂 M-01 端侧三道上限 / M-05 端云分流）"
+    },
+    {
       "date": "2026-12-08",
       "title": "结构化数据让模型自己查",
       "detail": "OpenRouter 40 题对照：挂两个工具的 agent 40/40、混合检索 16/40，schema 写错会让整类题全错；同日欧盟拟查 agent 逃逸、两家公司联合披露密码学弱点。（聚合转述）挂载 M-04:c1、c5、M-03:c7、M-06:c6。"
@@ -1794,11 +1799,6 @@
       "date": "2026-12-03",
       "title": "托管 API 的账落在四个系数上",
       "detail": "AWS 把开放权重模型 Ergo 同时做成 Bedrock 托管与可下载权重，Artificial Analysis 记录其评测生成 1.71 亿 token、高出行业中位数六成，单价低补不回总量；阿里云与 Google 的阶梯与缓存折算给出四系数口径。另记生成式 AI 应用登记制常态化（全国 731 款完成登记）。挂载 M-01:c6、M-05:c1、M-06:c6。"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "预训练门槛、模型自管上下文与内容打标",
-      "detail": "InfiX-V1 用 PACE 配方把前沿基座的预训练成本压到百万美元量级，门槛从算力转向配方（挂 M-01:c6、M-01:c5）。arXiv 2611.34147 让模型通过上下文 API 自己决定压缩什么，32K 预算下 GPT-6.1 从 21% 升到 56%，上下文管理权从脚手架移向模型（挂 M-04:c5、M-04:c3）。欧盟 AI 法案内容标记义务 12-02 生效，罚则两档不可混同，合规责任落在系统提供方；中国同步发布智能机器人研发伦理指引（挂 M-06:c6、M-06:c3）。来源方向：模型与架构、知识与记忆、安全与治理，2026-12-01/02。"
     }
   ]
 }
