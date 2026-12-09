@@ -13,7 +13,7 @@ description: D1 AI 认知基础 · 域页：模型能力从哪来，应用有哪
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
-    <a class="ka-topic-row" href="learn/d1/llm-landscape/" data-no-popover="true"><span class="kn">D1-01</span><span class="kt">大模型全景<small>架构占位、核心机制、获取路线与误读边界 · 3 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d1/llm-landscape/" data-no-popover="true"><span class="kn">D1-01</span><span class="kt">大模型全景<small>架构占位、核心机制、获取路线与误读边界 · 4 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>·</span> 规划主题</h2>

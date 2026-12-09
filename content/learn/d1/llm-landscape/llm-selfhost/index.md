@@ -98,6 +98,6 @@ description: 一张图看懂开放权重自部署：先过两道可算的门槛�
   </div>
   <nav class="ka-kp-nav">
     <a class="prev" href="learn/d1/llm-landscape/" data-no-popover="true"><div class="kn">← 返回主题</div><div class="kt">大模型全景</div></a>
-    <a class="next" href="learn/d1/llm-landscape/llm-api-route/" data-no-popover="true"><div class="kn">对照 →</div><div class="kt">托管 API：买的是运维，付的是计价器</div></a>
+    <a class="next" href="learn/d1/llm-landscape/llm-edge/" data-no-popover="true"><div class="kn">对照 →</div><div class="kt">端侧路线：分界线画在缺不缺外部信息上</div></a>
   </nav>
 </div>

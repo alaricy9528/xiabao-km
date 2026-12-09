@@ -1,6 +1,6 @@
 {
-  "version": 28,
-  "lastUpdated": "2026-12-08",
+  "version": 29,
+  "lastUpdated": "2026-12-09",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -22,7 +22,7 @@
           "enabled": true,
           "slug": "llm-landscape",
           "state": "growing",
-          "covered": ["llm-what-it-is", "llm-api-route", "llm-selfhost"],
+          "covered": ["llm-what-it-is", "llm-api-route", "llm-selfhost", "llm-edge"],
           "plan": [
             {
               "k": "llm-what-it-is",
@@ -369,7 +369,7 @@
           "outcome": "画出宿主、客户端与服务端的能力发现和调用关系。",
           "core": false,
           "pilot": false,
-          "enabled": false,
+          "enabled": true,
           "slug": "mcp",
           "state": "growing",
           "covered": ["mcp-what-it-is", "mcp-negotiation"],
@@ -753,7 +753,7 @@
           "outcome": "区分只读、草稿和产生外部影响的操作，定义授权、确认和留痕要求。",
           "core": true,
           "pilot": false,
-          "enabled": false,
+          "enabled": true,
           "slug": "permission-audit",
           "state": "growing",
           "covered": ["authorize-gate-evidence"],
@@ -832,12 +832,20 @@
   "launch": {
     "enabledDomains": 5,
     "publishedTopics": 9,
-    "publishedCards": 20,
+    "publishedCards": 21,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-09",
+      "title": "端侧路线：哪一段推理值得装进设备",
+      "domain": "d1",
+      "topic": "llm-landscape",
+      "card": "llm-edge",
+      "fam": "端侧路线"
+    },
     {
       "date": "2026-12-08",
       "title": "知识加工链路：切成什么样，就只能答什么样的问题",
@@ -893,46 +901,6 @@
       "topic": "llm-landscape",
       "card": "llm-api-route",
       "fam": "托管路线"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "上下文工程：每一步只把该看的放进窗口",
-      "domain": "d3",
-      "topic": "context-memory",
-      "card": "context-what-it-is",
-      "fam": "架构定位"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "MCP 能力协商：从一次握手到每个请求自带声明",
-      "domain": "d3",
-      "topic": "mcp",
-      "card": "mcp-negotiation",
-      "fam": "连接生命周期"
-    },
-    {
-      "date": "2026-11-30",
-      "title": "大模型在应用里占哪一格",
-      "domain": "d1",
-      "topic": "llm-landscape",
-      "card": "llm-what-it-is",
-      "fam": "架构定位"
-    },
-    {
-      "date": "2026-11-29",
-      "title": "MCP 到底约定了什么",
-      "domain": "d3",
-      "topic": "mcp",
-      "card": "mcp-what-it-is",
-      "fam": "协议定义"
-    },
-    {
-      "date": "2026-11-28",
-      "title": "Skill 更新为什么停在旧版本",
-      "domain": "d3",
-      "topic": "skills",
-      "card": "skill-update",
-      "fam": "更新"
     }
   ]
 }
