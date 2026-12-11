@@ -1,7 +1,7 @@
 ---
 title: 知识星图 · 学习目录
 publish: true
-description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规划主题、图文并重的知识文章。当前开通 D1-01 大模型全景、D3-01 智能体架构与执行循环、D3-02 智能体运行时、D3-05 MCP、D3-06 Skills 与能力封装、D3-08 上下文工程与智能体记忆、D4-02 工作流与智能流程自动化，其余主题仍在规划中。
+description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规划主题、图文并重的知识文章。当前开通 D1-01 大模型全景、D1-05 模型选型与能力边界、D3-01 智能体架构与执行循环、D3-02 智能体运行时、D3-05 MCP、D3-06 Skills 与能力封装、D3-08 上下文工程与智能体记忆、D4-02 工作流与智能流程自动化，其余主题仍在规划中。
 ---
 
 <div class="ai-learn ai-learn--map ka-view ka-view--overview">
@@ -23,7 +23,7 @@ description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规
       <div class="dnum">D1 / 01</div>
       <div class="dico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><ellipse cx="12" cy="12" rx="10" ry="5"></ellipse><ellipse cx="12" cy="12" rx="10" ry="5" transform="rotate(60 12 12)"></ellipse></svg></div>
       <h3>AI 认知基础</h3><p>模型能力从哪来、应用有哪些约束。极简地基，不做论文科普。</p>
-      <div class="dfoot"><span>4 篇 · 1/5 主题</span><div class="ka-bar"><i style="width:20%"></i></div></div>
+      <div class="dfoot"><span>5 篇 · 2/5 主题</span><div class="ka-bar"><i style="width:40%"></i></div></div>
     </div>
     <div class="ka-dcard" style="--ka-dc: var(--ka-violet)">
       <a class="ka-dcard-hit" href="learn/d2/" aria-label="进入知识工程域" data-no-popover="true"></a>

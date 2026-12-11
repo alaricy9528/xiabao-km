@@ -1,19 +1,20 @@
 ---
 title: D1 AI 认知基础
 publish: true
-description: D1 AI 认知基础 · 域页：模型能力从哪来，应用有哪些约束？5 个主题，已开通 D1-01 大模型全景。
+description: D1 AI 认知基础 · 域页：模型能力从哪来，应用有哪些约束？5 个主题，已开通 D1-01 大模型全景、D1-05 模型选型与能力边界。
 ---
 
 <div class="ai-learn ka-view ka-view--domain">
   <div class="ka-kp-crumb"><span>知识星图</span> / <span>D1 AI 认知基础</span></div>
   <div class="ka-card-head">
-    <div class="tagrow"><span class="ka-tag" style="--ka-dc: var(--ka-cyan)">D1 · 已开通</span><span class="ka-tag plain">1 / 5 主题已发布</span></div>
+    <div class="tagrow"><span class="ka-tag" style="--ka-dc: var(--ka-cyan)">D1 · 已开通</span><span class="ka-tag plain">2 / 5 主题已发布</span></div>
     <h1>AI 认知基础</h1>
     <p class="lede">核心问题：<em>模型能力从哪来，应用有哪些约束？</em>这是整个框架的极简地基——只留做工程绕不开的道理，不做论文科普；每个主题都回答"这对我做应用意味着什么"。</p>
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
     <a class="ka-topic-row" href="learn/d1/llm-landscape/" data-no-popover="true"><span class="kn">D1-01</span><span class="kt">大模型全景<small>架构占位、核心机制、获取路线与误读边界 · 4 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d1/model-selection/" data-no-popover="true"><span class="kn">D1-05</span><span class="kt">模型选型与能力边界<small>任务对到能力分层、档位内比成本、换型接口 · 1 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>·</span> 规划主题</h2>
@@ -21,7 +22,6 @@ description: D1 AI 认知基础 · 域页：模型能力从哪来，应用有哪
       <span class="ka-plan">D1-02 Transformer 与注意力</span>
       <span class="ka-plan">D1-03 预训练与后训练</span>
       <span class="ka-plan">D1-04 上下文、推理成本与延迟</span>
-      <span class="ka-plan core">D1-05 模型选型与能力边界</span>
     </div>
     <p class="ka-topic-note">标注 <b>core</b> 的是课程主线的核心主题。本域按学习路径逐个开通。</p>
   </div>

@@ -23,7 +23,7 @@ description: D1 AI 认知基础 · 主题 D1-01：大模型在应用架构里占
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>
-    <p class="ka-topic-note"><b>延伸</b> · D1-03 预训练与后训练、D1-05 模型选型与能力边界（规划中）——能力从哪来、按任务怎么选。<br><b>延伸</b> · <a href="learn/d3/mcp/mcp-what-it-is/" data-no-popover="true">D3-05 MCP 到底约定了什么</a>——模型要用上外部系统时的接口层。<br><b>风险</b> · <a href="learn/d5/permission-audit/authorize-gate-evidence/" data-no-popover="true">D5-03 授权、闸门、证据</a>——模型输出变成真实动作前的授权与留痕。</p>
+    <p class="ka-topic-note"><b>延伸</b> · D1-03 预训练与后训练（规划中）、<a href="learn/d1/model-selection/capability-tier/" data-no-popover="true">D1-05 模型选型：把任务对到能力分层上</a>——能力从哪来、按任务怎么选。<br><b>延伸</b> · <a href="learn/d3/mcp/mcp-what-it-is/" data-no-popover="true">D3-05 MCP 到底约定了什么</a>——模型要用上外部系统时的接口层。<br><b>风险</b> · <a href="learn/d5/permission-audit/authorize-gate-evidence/" data-no-popover="true">D5-03 授权、闸门、证据</a>——模型输出变成真实动作前的授权与留痕。</p>
   </div>
   <nav class="ka-kp-nav"><a class="prev" href="learn/d1/" data-no-popover="true"><div class="kn">← 返回知识域</div><div class="kt">D1 AI 认知基础</div></a><a class="next" href="learn/" data-no-popover="true"><div class="kn">回到总览 →</div><div class="kt">知识星图</div></a></nav>
 </div>

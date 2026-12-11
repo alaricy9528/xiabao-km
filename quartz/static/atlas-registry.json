@@ -1,6 +1,6 @@
 {
-  "version": 31,
-  "lastUpdated": "2026-12-11",
+  "version": 32,
+  "lastUpdated": "2026-12-12",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -98,11 +98,42 @@
           "outcome": "为一个任务列出评测用例，给出可复验的选型理由。",
           "core": true,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "model-selection",
+          "state": "growing",
+          "covered": ["capability-tier"],
+          "plan": [
+            {
+              "k": "capability-tier",
+              "t": "模型选型：把任务对到能力分层上",
+              "lv": "core",
+              "fam": "选型定位"
+            },
+            {
+              "k": "benchmark-limits",
+              "t": "榜单的边界：加权、题库与自测",
+              "lv": "sub",
+              "fam": "评测口径"
+            },
+            {
+              "k": "cost-per-task",
+              "t": "按任务算成本：单价、重试与复核",
+              "lv": "sub",
+              "fam": "成本口径"
+            },
+            {
+              "k": "model-switch",
+              "t": "换型契约：提示词、评测集与回退",
+              "lv": "sub",
+              "fam": "演进接口"
+            },
+            {
+              "k": "model-routing",
+              "t": "一个系统里的多型号分流",
+              "lv": "edge",
+              "fam": "组合"
+            }
+          ]
         }
       ]
     },
@@ -862,13 +893,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 10,
-    "publishedCards": 23,
+    "publishedTopics": 11,
+    "publishedCards": 24,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-12",
+      "title": "模型选型：把任务对到能力分层上",
+      "domain": "d1",
+      "topic": "model-selection",
+      "card": "capability-tier",
+      "fam": "选型定位"
+    },
     {
       "date": "2026-12-11",
       "title": "工具契约：一个终端能顶掉二十几个工具",
