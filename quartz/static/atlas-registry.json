@@ -1,6 +1,6 @@
 {
-  "version": 33,
-  "lastUpdated": "2026-12-13",
+  "version": 34,
+  "lastUpdated": "2026-12-14",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -744,11 +744,48 @@
           "outcome": "设定质量、成本、延迟和错误告警，设计发布与回滚。",
           "core": true,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "llmops",
+          "state": "growing",
+          "covered": ["llmops-what-it-is"],
+          "plan": [
+            {
+              "k": "llmops-what-it-is",
+              "t": "LLMOps：上线之后在运什么",
+              "lv": "core",
+              "fam": "运维定位"
+            },
+            {
+              "k": "eval-gate",
+              "t": "评测门禁：把「能上」写成可复算的分数",
+              "lv": "sub",
+              "fam": "发布门禁"
+            },
+            {
+              "k": "canary-shadow",
+              "t": "灰度与影子：先给一小撮真实流量",
+              "lv": "sub",
+              "fam": "放量验证"
+            },
+            {
+              "k": "cost-latency",
+              "t": "成本与延迟运维：缓存、路由与上下文",
+              "lv": "sub",
+              "fam": "运行时成本"
+            },
+            {
+              "k": "rollback-version",
+              "t": "版本与回滚：退回上一个已知好版本",
+              "lv": "sub",
+              "fam": "变更管控"
+            },
+            {
+              "k": "drift-monitor",
+              "t": "线上漂移：输入变了，分数什么时候掉",
+              "lv": "sub",
+              "fam": "线上观测"
+            }
+          ]
         },
         {
           "id": "D4-07",
@@ -893,13 +930,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 11,
-    "publishedCards": 25,
+    "publishedTopics": 12,
+    "publishedCards": 26,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-14",
+      "title": "LLMOps：上线之后，运维到底在运什么",
+      "domain": "d4",
+      "topic": "llmops",
+      "card": "llmops-what-it-is",
+      "fam": "运维定位"
+    },
     {
       "date": "2026-12-13",
       "title": "中断与恢复：长跑被打断之后，状态存在哪",
