@@ -51,7 +51,7 @@ description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规
       <div class="dnum">D5 / 05</div>
       <div class="dico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 5-3.5 7-8 8-4.5-1-8-3-8-8V7z"></path></svg></div>
       <h3>AI 治理与安全</h3><p>哪些风险需要约束、谁负责、怎样留证。横切前四域。</p>
-      <div class="dfoot"><span>1 篇 · 1/6 主题</span><div class="ka-bar"><i style="width:16.7%"></i></div></div>
+      <div class="dfoot"><span>2 篇 · 1/6 主题</span><div class="ka-bar"><i style="width:16.7%"></i></div></div>
     </div>
   </div>
   <div class="ka-sec-head"><h2>认知星图<small>Interactive Atlas · 五域节点</small></h2><div class="line"></div></div>

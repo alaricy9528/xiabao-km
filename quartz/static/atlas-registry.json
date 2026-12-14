@@ -1,6 +1,6 @@
 {
-  "version": 34,
-  "lastUpdated": "2026-12-14",
+  "version": 35,
+  "lastUpdated": "2026-12-15",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -855,7 +855,7 @@
           "enabled": true,
           "slug": "permission-audit",
           "state": "growing",
-          "covered": ["authorize-gate-evidence"],
+          "covered": ["authorize-gate-evidence", "permission-least-privilege"],
           "plan": [
             {
               "k": "authorize-gate-evidence",
@@ -931,12 +931,20 @@
   "launch": {
     "enabledDomains": 5,
     "publishedTopics": 12,
-    "publishedCards": 26,
+    "publishedCards": 27,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-15",
+      "title": "最小权限：agent 的权限按任务开，也按任务收",
+      "domain": "d5",
+      "topic": "permission-audit",
+      "card": "permission-least-privilege",
+      "fam": "事前授权"
+    },
     {
       "date": "2026-12-14",
       "title": "LLMOps：上线之后，运维到底在运什么",

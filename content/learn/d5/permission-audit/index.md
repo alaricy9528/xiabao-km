@@ -1,7 +1,7 @@
 ---
 title: 权限、人工审批与动作审计 · D5-03
 publish: true
-description: D5 AI 治理与安全 · 主题 D5-03：agent 的风险落在动作上，动作可以切成三段时间分别设卡——做之前的授权、正在做的闸门、做完之后的证据；审计的判据不是有没有日志，而是别人能不能把一条动作拼回来。1 篇知识文章。
+description: D5 AI 治理与安全 · 主题 D5-03：agent 的风险落在动作上，动作可以切成三段时间分别设卡——做之前的授权、正在做的闸门、做完之后的证据；审计的判据不是有没有日志，而是别人能不能把一条动作拼回来。2 篇知识文章。
 ---
 
 <div class="ai-learn ka-view ka-view--topic">
@@ -9,7 +9,7 @@ description: D5 AI 治理与安全 · 主题 D5-03：agent 的风险落在动作
   <div class="ka-card-head">
     <div class="tagrow">
       <span class="ka-tag" style="--ka-dc: var(--ka-rot)">D5-03 · 主题</span>
-      <span class="ka-tag plain">1 篇知识文章</span>
+      <span class="ka-tag plain">2 篇知识文章</span>
     </div>
     <h1>权限、人工审批与动作审计</h1>
     <p class="lede">学完能<em>说清控制点为什么必须压在动作上</em>：同一件事被切成三个时刻，各自卡什么、闸门按什么分级、证据要满足什么才算数，以及四组最容易混起来的说法。</p>
@@ -17,6 +17,7 @@ description: D5 AI 治理与安全 · 主题 D5-03：agent 的风险落在动作
   <div class="ka-topic-block">
     <h2><span>◆</span> 知识文章</h2>
     <a class="ka-topic-row" href="learn/d5/permission-audit/authorize-gate-evidence/" data-no-popover="true"><span class="kn">01</span><span class="kt">授权、闸门、证据：把 agent 的动作分成三段时间<small>三段时间上的卡点、按可逆性分级的闸门、可重建的证据链、四组误读</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d5/permission-audit/permission-least-privilege/" data-no-popover="true"><span class="kn">02</span><span class="kt">最小权限：agent 的权限按任务开，也按任务收<small>身份/范围/时效三层同心收窄、静态窄角色与按任务签发两条发法、四组误读</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>

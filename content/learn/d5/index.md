@@ -13,7 +13,7 @@ description: D5 AI 治理与安全 · 域页：哪些风险需要约束，谁负
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
-    <a class="ka-topic-row" href="learn/d5/permission-audit/" data-no-popover="true"><span class="kn">D5-03</span><span class="kt">权限、人工审批与动作审计<small>动作的三段时间、按可逆性分级的闸门、可重建的证据链 · 1 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d5/permission-audit/" data-no-popover="true"><span class="kn">D5-03</span><span class="kt">权限、人工审批与动作审计<small>动作的三段时间、按可逆性分级的闸门、可重建的证据链 · 2 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>·</span> 规划主题</h2>
