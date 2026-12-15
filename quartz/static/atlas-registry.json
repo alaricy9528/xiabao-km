@@ -1,6 +1,6 @@
 {
-  "version": 35,
-  "lastUpdated": "2026-12-15",
+  "version": 36,
+  "lastUpdated": "2026-12-16",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -62,11 +62,42 @@
           "outcome": "用一个架构例子解释上下文长度、延迟与资源占用的关系。",
           "core": false,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "transformer",
+          "state": "growing",
+          "covered": ["transformer-what-it-is"],
+          "plan": [
+            {
+              "k": "transformer-what-it-is",
+              "t": "Transformer：一句话里谁该看谁，一遍算完",
+              "lv": "core",
+              "fam": "架构定位"
+            },
+            {
+              "k": "attention-core",
+              "t": "注意力计算：Query、Key、Value 各算什么",
+              "lv": "sub",
+              "fam": "核心计算"
+            },
+            {
+              "k": "multi-head",
+              "t": "多头与 KV 共享：头数、缓存与显存",
+              "lv": "sub",
+              "fam": "头与缓存"
+            },
+            {
+              "k": "position-encoding",
+              "t": "位置编码：顺序信息怎么加进去",
+              "lv": "sub",
+              "fam": "顺序信息"
+            },
+            {
+              "k": "attention-cost",
+              "t": "平方成本：上下文变长，时间与显存怎么涨",
+              "lv": "sub",
+              "fam": "成本结构"
+            }
+          ]
         },
         {
           "id": "D1-03",
@@ -930,13 +961,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 12,
-    "publishedCards": 27,
+    "publishedTopics": 13,
+    "publishedCards": 28,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-16",
+      "title": "Transformer：一句话里谁该看谁，一遍算完",
+      "domain": "d1",
+      "topic": "transformer",
+      "card": "transformer-what-it-is",
+      "fam": "架构定位"
+    },
     {
       "date": "2026-12-15",
       "title": "最小权限：agent 的权限按任务开，也按任务收",
