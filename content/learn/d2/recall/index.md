@@ -1,7 +1,7 @@
 ---
 title: 知识召回与 RAG · D2-05
 publish: true
-description: D2 知识工程 · 主题 D2-05：答不对先查取回——候选池、召回、重排、上下文逐层收窄，便宜的召回做宽、昂贵的重排做窄；三种召回各管一类问法，池子里没有的东西后三步都补不回。1 篇知识文章。
+description: D2 知识工程 · 主题 D2-05：答不对先查取回——候选池、召回、重排、上下文逐层收窄，便宜的召回做宽、昂贵的重排做窄；三种召回各管一类问法，池子里没有的东西后三步都补不回。2 篇知识文章。
 ---
 
 <div class="ai-learn ka-view ka-view--topic">
@@ -9,7 +9,7 @@ description: D2 知识工程 · 主题 D2-05：答不对先查取回——候选
   <div class="ka-card-head">
     <div class="tagrow">
       <span class="ka-tag" style="--ka-dc: var(--ka-violet)">D2-05 · 主题</span>
-      <span class="ka-tag plain">1 篇知识文章</span>
+      <span class="ka-tag plain">2 篇知识文章</span>
     </div>
     <h1>知识召回与 RAG</h1>
     <p class="lede">学完能<em>说清一次取回要过几道关口、每道关口的判据为什么贵一档</em>：三种召回各管哪类问法、两段式为什么必须一宽一窄，以及「模型不行」其实发生在哪一步。</p>
@@ -17,6 +17,7 @@ description: D2 知识工程 · 主题 D2-05：答不对先查取回——候选
   <div class="ka-topic-block">
     <h2><span>◆</span> 知识文章</h2>
     <a class="ka-topic-row" href="learn/d2/recall/recall-ceiling/" data-no-popover="true"><span class="kn">01</span><span class="kt">知识召回：答不对，往往在取回那一步就错了<small>五层收窄、三种召回的分工、两段式的成本差、四组误读</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d2/recall/recall-hybrid/" data-no-popover="true"><span class="kn">02</span><span class="kt">稀疏、稠密与混合召回：问法形态决定用哪路<small>两本账、四行路由、RRF 合名次、四组误读</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>
