@@ -1,6 +1,6 @@
 {
-  "version": 39,
-  "lastUpdated": "2026-12-19",
+  "version": 40,
+  "lastUpdated": "2026-12-20",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -105,11 +105,42 @@
           "outcome": "说明预训练、监督微调与强化学习等方法针对的问题，判断某项能力或行为需用什么证据检验。",
           "core": false,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "pretrain-posttrain",
+          "state": "growing",
+          "covered": ["pretrain-posttrain-what-it-is"],
+          "plan": [
+            {
+              "k": "pretrain-posttrain-what-it-is",
+              "t": "预训练与后训练：先学世界的分布，再塑做事的行为",
+              "lv": "core",
+              "fam": "训练定位"
+            },
+            {
+              "k": "pretrain-objective-data",
+              "t": "预训练目标与语料：下一 token 预测学出了什么",
+              "lv": "sub",
+              "fam": "预训练目标"
+            },
+            {
+              "k": "sft-instruction",
+              "t": "监督微调：指令示范把基座变成助手，也带来锐化",
+              "lv": "sub",
+              "fam": "监督微调"
+            },
+            {
+              "k": "rlhf-rlvr-reward",
+              "t": "RLHF 与 RLVR：奖励从哪来，能优化什么不能优化什么",
+              "lv": "sub",
+              "fam": "奖励来源"
+            },
+            {
+              "k": "posttrain-data-recipe",
+              "t": "后训练数据配方：合成、蒸馏与筛选",
+              "lv": "sub",
+              "fam": "数据配方"
+            }
+          ]
         },
         {
           "id": "D1-04",
@@ -992,13 +1023,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 14,
-    "publishedCards": 31,
+    "publishedTopics": 15,
+    "publishedCards": 32,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-20",
+      "title": "预训练与后训练：先学世界的分布，再塑做事的行为",
+      "domain": "d1",
+      "topic": "pretrain-posttrain",
+      "card": "pretrain-posttrain-what-it-is",
+      "fam": "训练定位"
+    },
     {
       "date": "2026-12-19",
       "title": "稀疏、稠密与混合召回：问法形态决定用哪路",
