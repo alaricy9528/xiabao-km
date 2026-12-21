@@ -1,6 +1,6 @@
 {
-  "version": 41,
-  "lastUpdated": "2026-12-21",
+  "version": 42,
+  "lastUpdated": "2026-12-22",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -709,11 +709,48 @@
           "outcome": "用同一个案例比较平台的开发、运行、集成和管控能力。",
           "core": false,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "agent-platform",
+          "state": "growing",
+          "covered": ["agent-platform-what-it-is"],
+          "plan": [
+            {
+              "k": "agent-platform-what-it-is",
+              "t": "智能体开发平台：模型之外的四层，决定 Agent 能不能上线",
+              "lv": "core",
+              "fam": "平台定位"
+            },
+            {
+              "k": "platform-canvas-route",
+              "t": "画布编排：节点与连线能表达多复杂的控制流",
+              "lv": "sub",
+              "fam": "画布编排"
+            },
+            {
+              "k": "platform-code-framework",
+              "t": "代码框架：把控制流和状态留在自己版本库",
+              "lv": "sub",
+              "fam": "代码框架"
+            },
+            {
+              "k": "platform-managed-runtime",
+              "t": "托管运行时：会话、沙箱与伸缩谁在运维",
+              "lv": "sub",
+              "fam": "托管运行时"
+            },
+            {
+              "k": "platform-four-questions",
+              "t": "平台选型四问：同一个案例过开发、运行、集成、管控",
+              "lv": "sub",
+              "fam": "平台评测"
+            },
+            {
+              "k": "platform-boundary",
+              "t": "平台与流程的接缝：Agent 作为流程里的一格",
+              "lv": "sub",
+              "fam": "平台边界"
+            }
+          ]
         },
         {
           "id": "D4-02",
@@ -1023,13 +1060,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 15,
-    "publishedCards": 33,
+    "publishedTopics": 16,
+    "publishedCards": 34,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-22",
+      "title": "智能体开发平台：模型之外的四层，决定 Agent 能不能上线",
+      "domain": "d4",
+      "topic": "agent-platform",
+      "card": "agent-platform-what-it-is",
+      "fam": "平台定位"
+    },
     {
       "date": "2026-12-21",
       "title": "上下文压缩：摘要留下的与丢掉的是什么",
