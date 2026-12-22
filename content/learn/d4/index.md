@@ -14,7 +14,7 @@ description: D4 AI 工程与平台 · 域页：怎样把能力接入业务、上
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
     <a class="ka-topic-row" href="learn/d4/agent-platform/" data-no-popover="true"><span class="kn">D4-01</span><span class="kt">智能体开发平台<small>平台定位、三条建法、四问核对、四组误读 · 1 篇知识文章</small></span><span class="ko">→</span></a>
-    <a class="ka-topic-row" href="learn/d4/workflow/" data-no-popover="true"><span class="kn">D4-02</span><span class="kt">工作流与智能流程自动化<small>流程与判断的分工、三种摆法、交界契约 · 2 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d4/workflow/" data-no-popover="true"><span class="kn">D4-02</span><span class="kt">工作流与智能流程自动化<small>流程与判断的分工、三种摆法、交界契约 · 3 篇知识文章</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d4/llmops/" data-no-popover="true"><span class="kn">D4-06</span><span class="kt">LLMOps 与上线运维<small>三道闸门与回滚回路、三条路线、四组误读 · 1 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">

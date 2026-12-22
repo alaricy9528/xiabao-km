@@ -1,6 +1,6 @@
 {
-  "version": 42,
-  "lastUpdated": "2026-12-22",
+  "version": 43,
+  "lastUpdated": "2026-12-23",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -761,7 +761,7 @@
           "enabled": true,
           "slug": "workflow",
           "state": "growing",
-          "covered": ["workflow-model-step", "workflow-exception-branch"],
+          "covered": ["workflow-model-step", "workflow-exception-branch", "workflow-contract"],
           "plan": [
             {
               "k": "workflow-model-step",
@@ -1061,12 +1061,20 @@
   "launch": {
     "enabledDomains": 5,
     "publishedTopics": 16,
-    "publishedCards": 34,
+    "publishedCards": 35,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-23",
+      "title": "交界契约：流程把一步交给模型，要写清哪四件事",
+      "domain": "d4",
+      "topic": "workflow",
+      "card": "workflow-contract",
+      "fam": "交界契约"
+    },
     {
       "date": "2026-12-22",
       "title": "智能体开发平台：模型之外的四层，决定 Agent 能不能上线",
