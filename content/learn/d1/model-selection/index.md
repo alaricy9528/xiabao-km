@@ -20,7 +20,7 @@ description: D1 AI 认知基础 · 主题 D1-05：按任务把模型对到能力
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>
-    <p class="ka-topic-note"><b>先学</b> · <a href="learn/d1/llm-landscape/llm-what-it-is/" data-no-popover="true">D1-01 大模型在应用里占哪一格</a>——先分清模型、工具与应用各层责任，再谈挑哪一个。<br><b>延伸</b> · D1-04 上下文、推理成本与延迟（规划中）——同一档位内的成本结构；D4-05 提示词配置与版本实验（规划中）——换型的工程手段。<br><b>风险</b> · <a href="learn/d5/permission-audit/authorize-gate-evidence/" data-no-popover="true">D5-03 授权、闸门、证据</a>——选型放宽了能力，授权边界不能跟着放宽。</p>
+    <p class="ka-topic-note"><b>先学</b> · <a href="learn/d1/llm-landscape/llm-what-it-is/" data-no-popover="true">D1-01 大模型在应用里占哪一格</a>——先分清模型、工具与应用各层责任，再谈挑哪一个。<br><b>延伸</b> · <a href="learn/d1/context-cost/context-cost-what-it-is/" data-no-popover="true">D1-04 上下文、推理成本与延迟</a>——同一档位内的成本结构；D4-05 提示词配置与版本实验（规划中）——换型的工程手段。<br><b>风险</b> · <a href="learn/d5/permission-audit/authorize-gate-evidence/" data-no-popover="true">D5-03 授权、闸门、证据</a>——选型放宽了能力，授权边界不能跟着放宽。</p>
   </div>
   <div class="ka-topic-block">
     <h2><span>·</span> 主题边界</h2>
