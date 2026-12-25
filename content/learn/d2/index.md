@@ -13,7 +13,7 @@ description: D2 知识工程 · 域页：怎样把资料加工成可检索、可
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
-    <a class="ka-topic-row" href="learn/d2/knowledge-pipeline/" data-no-popover="true"><span class="kn">D2-04</span><span class="kt">知识加工与消费链路<small>四格产物、三种形态的边界、谁发起取数 · 1 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d2/knowledge-pipeline/" data-no-popover="true"><span class="kn">D2-04</span><span class="kt">知识加工与消费链路<small>四格产物、三种形态的边界、切块与补全、谁发起取数 · 2 篇知识文章</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d2/recall/" data-no-popover="true"><span class="kn">D2-05</span><span class="kt">知识召回与 RAG<small>五层收窄、三种召回的分工、两段式的成本差 · 2 篇知识文章</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
