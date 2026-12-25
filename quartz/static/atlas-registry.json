@@ -1,6 +1,6 @@
 {
-  "version": 45,
-  "lastUpdated": "2026-12-25",
+  "version": 46,
+  "lastUpdated": "2026-12-26",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -1001,11 +1001,42 @@
           "outcome": "建立来源、处理权限、公开范围与留存期限的核验记录。",
           "core": false,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "data-privacy",
+          "state": "growing",
+          "covered": ["data-privacy-what-it-is"],
+          "plan": [
+            {
+              "k": "data-privacy-what-it-is",
+              "t": "数据隐私与公开范围：来源、授权、公开、留存四道关",
+              "lv": "core",
+              "fam": "范围定位"
+            },
+            {
+              "k": "pii-boundary",
+              "t": "个人信息的边界：去标识为什么还不等于匿名",
+              "lv": "sub",
+              "fam": "隐私识别"
+            },
+            {
+              "k": "copyright-two-ends",
+              "t": "版权两头：训练语料与模型输出各看什么",
+              "lv": "sub",
+              "fam": "版权归属"
+            },
+            {
+              "k": "disclosure-tiers",
+              "t": "公开范围三档：内部、有限外发与公开发布",
+              "lv": "sub",
+              "fam": "公开分级"
+            },
+            {
+              "k": "retention-deletion",
+              "t": "留存与删除：到期后副本与索引怎么清",
+              "lv": "sub",
+              "fam": "留存删除"
+            }
+          ]
         },
         {
           "id": "D5-03",
@@ -1091,13 +1122,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 17,
-    "publishedCards": 37,
+    "publishedTopics": 18,
+    "publishedCards": 38,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-26",
+      "title": "数据隐私与公开范围：来源、授权、公开、留存四道关",
+      "domain": "d5",
+      "topic": "data-privacy",
+      "card": "data-privacy-what-it-is",
+      "fam": "范围定位"
+    },
     {
       "date": "2026-12-25",
       "title": "切块与上下文补全：检索只认块，块读得懂才答得出",
