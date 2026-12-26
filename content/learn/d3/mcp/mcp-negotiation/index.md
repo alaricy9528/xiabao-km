@@ -235,6 +235,6 @@ description: 协商谈的是版本、能力与扩展三样，产出的是本次�
   </div>
   <nav class="ka-kp-nav">
     <a class="prev" href="learn/d3/mcp/mcp-what-it-is/" data-no-popover="true"><div class="kn">← 上一篇</div><div class="kt">MCP 到底约定了什么</div></a>
-    <a class="next" href="learn/d3/" data-no-popover="true"><div class="kn">知识域 →</div><div class="kt">D3 智能体工程</div></a>
+    <a class="next" href="learn/d3/mcp/mcp-primitives/" data-no-popover="true"><div class="kn">下一篇 →</div><div class="kt">MCP 能力原语：工具归模型选，资源归应用给，提示归用户点</div></a>
   </nav>
 </div>
