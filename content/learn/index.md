@@ -1,7 +1,7 @@
 ---
 title: 知识星图 · 学习目录
 publish: true
-description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规划主题、图文并重的知识文章。当前开通 D1-01 大模型全景、D1-02 Transformer 与注意力、D1-03 预训练与后训练、D1-04 上下文、推理成本与延迟、D1-05 模型选型与能力边界、D3-01 智能体架构与执行循环、D3-02 智能体运行时、D3-05 MCP、D3-06 Skills 与能力封装、D3-08 上下文工程与智能体记忆、D4-01 智能体开发平台、D4-02 工作流与智能流程自动化、D4-06 LLMOps 与上线运维、D5-01 AI 治理框架落地、D5-02 数据隐私、版权与公开范围、D5-03 权限、人工审批与动作审计，其余主题仍在规划中。
+description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规划主题、图文并重的知识文章。当前开通 D1-01 大模型全景、D1-02 Transformer 与注意力、D1-03 预训练与后训练、D1-04 上下文、推理成本与延迟、D1-05 模型选型与能力边界、D2-04 知识加工与消费链路、D2-05 知识召回与 RAG、D2-07 个人知识库、D3-01 智能体架构与执行循环、D3-02 智能体运行时、D3-05 MCP、D3-06 Skills 与能力封装、D3-08 上下文工程与智能体记忆、D4-01 智能体开发平台、D4-02 工作流与智能流程自动化、D4-06 LLMOps 与上线运维、D5-01 AI 治理框架落地、D5-02 数据隐私、版权与公开范围、D5-03 权限、人工审批与动作审计，其余主题仍在规划中。
 ---
 
 <div class="ai-learn ai-learn--map ka-view ka-view--overview">
@@ -30,7 +30,7 @@ description: 一张按认知对象铺开的 AI 知识版图：五域、38 个规
       <div class="dnum">D2 / 02</div>
       <div class="dico"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path><circle cx="8" cy="7" r="1.5" fill="currentColor"></circle><circle cx="16" cy="12" r="1.5" fill="currentColor"></circle></svg></div>
       <h3>知识工程</h3><p>把资料加工成可检索、可维护、能追溯的知识。</p>
-      <div class="dfoot"><span>4 篇 · 2/9 主题</span><div class="ka-bar"><i style="width:22.2%"></i></div></div>
+      <div class="dfoot"><span>5 篇 · 3/9 主题</span><div class="ka-bar"><i style="width:33.3%"></i></div></div>
     </div>
     <div class="ka-dcard" style="--ka-dc: var(--ka-green)">
       <a class="ka-dcard-hit" href="learn/d3/" aria-label="进入智能体工程域" data-no-popover="true"></a>
