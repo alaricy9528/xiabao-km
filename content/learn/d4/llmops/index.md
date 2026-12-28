@@ -1,7 +1,7 @@
 ---
 title: LLMOps 与上线运维 · D4-06
 publish: true
-description: D4 AI 工程与平台 · 主题 D4-06：模型上线后运维对象从「进程存活」变成「行为在允诺范围内」，靠发布前门禁、发布中灰度、发布后观测三道闸门加一条回滚回路闭合；三条路线有先后，跳过门禁直接灰度就是赌。1 篇知识文章。
+description: D4 AI 工程与平台 · 主题 D4-06：模型上线后运维对象从「进程存活」变成「行为在允诺范围内」，靠发布前门禁、发布中灰度、发布后观测三道闸门加一条回滚回路闭合；三条路线有先后，跳过门禁直接灰度就是赌。2 篇知识文章。
 ---
 
 <div class="ai-learn ka-view ka-view--topic">
@@ -9,7 +9,7 @@ description: D4 AI 工程与平台 · 主题 D4-06：模型上线后运维对象
   <div class="ka-card-head">
     <div class="tagrow">
       <span class="ka-tag" style="--ka-dc: var(--ka-amber)">D4-06 · 主题</span>
-      <span class="ka-tag plain">1 篇知识文章</span>
+      <span class="ka-tag plain">2 篇知识文章</span>
     </div>
     <h1>LLMOps 与上线运维</h1>
     <p class="lede">学完能<em>说清模型上线后到底在运维什么</em>：为什么行为不可复现是分水岭、三道闸门各自判哪一件事、三条路线为什么有先后，以及把「有日志」「能回滚」「A/B 过」当成质量保证的四个误读。</p>
@@ -17,6 +17,7 @@ description: D4 AI 工程与平台 · 主题 D4-06：模型上线后运维对象
   <div class="ka-topic-block">
     <h2><span>◆</span> 知识文章</h2>
     <a class="ka-topic-row" href="learn/d4/llmops/llmops-what-it-is/" data-no-popover="true"><span class="kn">01</span><span class="kt">LLMOps：上线之后，运维到底在运什么<small>三处差异、三道闸门与回滚回路、三条路线、四组误读</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d4/llmops/eval-gate/" data-no-popover="true"><span class="kn">02</span><span class="kt">评测门禁：把「能上」写成可复算的分数<small>四步与分数卡、三种判分口径、三层门禁、四组误读</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>

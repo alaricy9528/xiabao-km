@@ -1,6 +1,6 @@
 {
-  "version": 48,
-  "lastUpdated": "2026-12-28",
+  "version": 49,
+  "lastUpdated": "2026-12-29",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -908,7 +908,7 @@
           "enabled": true,
           "slug": "llmops",
           "state": "growing",
-          "covered": ["llmops-what-it-is"],
+          "covered": ["llmops-what-it-is", "eval-gate"],
           "plan": [
             {
               "k": "llmops-what-it-is",
@@ -1154,12 +1154,20 @@
   "launch": {
     "enabledDomains": 5,
     "publishedTopics": 19,
-    "publishedCards": 40,
+    "publishedCards": 41,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "评测门禁：把「能上」写成可复算的分数",
+      "domain": "d4",
+      "topic": "llmops",
+      "card": "eval-gate",
+      "fam": "发布门禁"
+    },
     {
       "date": "2026-12-28",
       "title": "个人知识库：把一次学习变成可复用的来源、概念与判断",
@@ -1247,14 +1255,6 @@
       "topic": "gov-framework",
       "card": "gov-framework-what-it-is",
       "fam": "框架定位"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "验证闭环：谁来判断这一步做对了",
-      "domain": "d3",
-      "topic": "harness",
-      "card": "harness-verify",
-      "fam": "验证"
     }
   ]
 }
