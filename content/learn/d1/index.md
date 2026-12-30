@@ -13,7 +13,7 @@ description: D1 AI 认知基础 · 域页：模型能力从哪来，应用有哪
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 已发布主题</h2>
-    <a class="ka-topic-row" href="learn/d1/llm-landscape/" data-no-popover="true"><span class="kn">D1-01</span><span class="kt">大模型全景<small>架构占位、核心机制、获取路线与误读边界 · 4 篇知识文章</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d1/llm-landscape/" data-no-popover="true"><span class="kn">D1-01</span><span class="kt">大模型全景<small>架构占位、核心机制、获取路线、定制叠加与误读边界 · 5 篇知识文章</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d1/transformer/" data-no-popover="true"><span class="kn">D1-02</span><span class="kt">Transformer 与注意力<small>自注意力、多头与位置编码，上下文长度成为成本的起点 · 1 篇知识文章</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d1/pretrain-posttrain/" data-no-popover="true"><span class="kn">D1-03</span><span class="kt">预训练与后训练<small>预训练学分布、后训练塑行为，三种奖励来源与常见误读 · 1 篇知识文章</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d1/context-cost/" data-no-popover="true"><span class="kn">D1-04</span><span class="kt">上下文、推理成本与延迟<small>输入与输出两笔账、首字与逐字两段延迟、三条降账路线 · 1 篇知识文章</small></span><span class="ko">→</span></a>

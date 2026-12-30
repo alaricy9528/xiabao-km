@@ -1,7 +1,7 @@
 ---
 title: 大模型全景 · D1-01
 publish: true
-description: D1 AI 认知基础 · 主题 D1-01：大模型在应用架构里占模型层一格，拿到能力有三条路线，托管买运维、自部署换控制权、端侧换离线与延迟。4 篇知识文章。
+description: D1 AI 认知基础 · 主题 D1-01：大模型在应用架构里占模型层一格，拿到能力有三条路线，托管买运维、自部署换控制权、端侧换离线与延迟、微调做定制叠加。5 篇知识文章。
 ---
 
 <div class="ai-learn ka-view ka-view--topic">
@@ -9,10 +9,10 @@ description: D1 AI 认知基础 · 主题 D1-01：大模型在应用架构里占
   <div class="ka-card-head">
     <div class="tagrow">
       <span class="ka-tag" style="--ka-dc: var(--ka-cyan)">D1-01 · 主题</span>
-      <span class="ka-tag plain">4 篇知识文章</span>
+      <span class="ka-tag plain">5 篇知识文章</span>
     </div>
     <h1>大模型全景</h1>
-    <p class="lede">学完能<em>画清楚模型、工具与应用各层承担什么责任</em>：大模型占模型层一格的通用接口定位、预测下一个 token 的核心机制、拿到能力的三条路线，以及「模型不是产品」的边界。</p>
+    <p class="lede">学完能<em>画清楚模型、工具与应用各层承担什么责任</em>：大模型占模型层一格的通用接口定位、预测下一个 token 的核心机制、拿到能力的三条路线、在路线上再叠一层的微调定制，以及「模型不是产品」的边界。</p>
   </div>
   <div class="ka-topic-block">
     <h2><span>◆</span> 知识文章</h2>
@@ -20,6 +20,7 @@ description: D1 AI 认知基础 · 主题 D1-01：大模型在应用架构里占
     <a class="ka-topic-row" href="learn/d1/llm-landscape/llm-api-route/" data-no-popover="true"><span class="kn">02</span><span class="kt">托管 API：买的是运维，付的是计价器<small>分工边界、计价四系数、部署属性、三组误读</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d1/llm-landscape/llm-selfhost/" data-no-popover="true"><span class="kn">03</span><span class="kt">开源权重自部署：把模型搬进自己机房<small>显存账、吞吐账、三条控制权、四组误读</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d1/llm-landscape/llm-edge/" data-no-popover="true"><span class="kn">04</span><span class="kt">端侧路线：哪一段推理值得装进设备<small>分界线、三种分工、三道上限、四组误读</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d1/llm-landscape/llm-finetune/" data-no-popover="true"><span class="kn">05</span><span class="kt">微调定制：改行为叠一层，补知识靠检索<small>三层叠加、三条路线、三手法分工、四组误读</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>
