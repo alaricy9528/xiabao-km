@@ -1,6 +1,6 @@
 {
-  "version": 51,
-  "lastUpdated": "2026-12-31",
+  "version": 52,
+  "lastUpdated": "2027-01-01",
   "schema": "knowledge-atlas/v2",
   "note": "结构化主题台账：五域、主题、试点状态，以及每个主题的知识点账本（state/covered/plan）。侧栏/星图/总览/计数共享此视图。state=blank|seeded|growing|saturated，plan 首项恒为 lv:core 总纲篇。域名与主题 ID 固定，名称和顺序可调整。随站点版本管理。",
   "domains": [
@@ -742,11 +742,42 @@
           "outcome": "在同一任务上比较单智能体与分工方案，记录交接失败与成本。",
           "core": false,
           "pilot": false,
-          "enabled": false,
-          "slug": "",
-          "state": "blank",
-          "covered": [],
-          "plan": []
+          "enabled": true,
+          "slug": "multi-agent",
+          "state": "growing",
+          "covered": ["multi-agent-what-it-is"],
+          "plan": [
+            {
+              "k": "multi-agent-what-it-is",
+              "t": "多智能体协作：该不该拆、怎么交接、成本怎么算",
+              "lv": "core",
+              "fam": "协作定位"
+            },
+            {
+              "k": "orchestrator-workers",
+              "t": "主管-工人：一个 lead 拆活、分派、汇总怎么定",
+              "lv": "sub",
+              "fam": "组织形态"
+            },
+            {
+              "k": "peer-handoff",
+              "t": "对等协作与交接物：没有总指挥时靠什么接上",
+              "lv": "sub",
+              "fam": "交接契约"
+            },
+            {
+              "k": "context-isolation",
+              "t": "上下文隔离：拆开窗口省了什么，又丢了什么",
+              "lv": "sub",
+              "fam": "上下文账"
+            },
+            {
+              "k": "multi-agent-cost",
+              "t": "多智能体的成本账：15 倍 token 花在哪、什么时候值",
+              "lv": "sub",
+              "fam": "成本账"
+            }
+          ]
         },
         {
           "id": "D3-10",
@@ -1190,13 +1221,21 @@
   ],
   "launch": {
     "enabledDomains": 5,
-    "publishedTopics": 20,
-    "publishedCards": 43,
+    "publishedTopics": 21,
+    "publishedCards": 44,
     "plannedTopics": 38,
     "pilotTopics": ["D3-06"],
     "coursePath": ["D1-05", "D2-04", "D2-05", "D5-03", "D3-06", "D4-02", "D4-06"]
   },
   "recent": [
+    {
+      "date": "2027-01-01",
+      "title": "多智能体协作：该不该拆、怎么交接、成本怎么算",
+      "domain": "d3",
+      "topic": "multi-agent",
+      "card": "multi-agent-what-it-is",
+      "fam": "协作定位"
+    },
     {
       "date": "2026-12-31",
       "title": "微调定制：改行为叠一层，补知识靠检索",
