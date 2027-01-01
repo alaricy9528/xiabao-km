@@ -1,7 +1,7 @@
 ---
 title: 智能体运行时 · D3-02
 publish: true
-description: D3 智能体工程 · 主题 D3-02：分清交互形态、权限审批、推理深度三层控制，为同一任务设计中断恢复、降级和运行轨迹记录。2 篇知识文章。
+description: D3 智能体工程 · 主题 D3-02：分清交互形态、权限审批、推理深度三层控制，为同一任务设计中断恢复、降级和运行轨迹记录。3 篇知识文章。
 ---
 
 <div class="ai-learn ka-view ka-view--topic">
@@ -9,7 +9,7 @@ description: D3 智能体工程 · 主题 D3-02：分清交互形态、权限审
   <div class="ka-card-head">
     <div class="tagrow">
       <span class="ka-tag" style="--ka-dc: var(--ka-green)">D3-02 · 已开通</span>
-      <span class="ka-tag plain">2 篇知识文章</span>
+      <span class="ka-tag plain">3 篇知识文章</span>
     </div>
     <h1>智能体运行时</h1>
     <p class="lede">学完能<em>分清交互形态、权限审批、推理深度三层控制，为同一任务设计中断恢复、降级和运行轨迹记录</em>。先看「计划 / 思考 / Agent」这些名字各自落在哪一层。</p>
@@ -18,6 +18,7 @@ description: D3 智能体工程 · 主题 D3-02：分清交互形态、权限审
     <h2><span>◆</span> 知识文章</h2>
     <a class="ka-topic-row" href="learn/d3/agent-modes/agent-modes-knobs/" data-no-popover="true"><span class="kn">01</span><span class="kt">Agent 模式、计划模式、思考模式：三层控制<small>谁圈定范围 · 审批与沙箱两层 · 努力档与思考开关</small></span><span class="ko">→</span></a>
     <a class="ka-topic-row" href="learn/d3/agent-modes/agent-interrupt/" data-no-popover="true"><span class="kn">02</span><span class="kt">中断与恢复：长跑被打断之后，状态存在哪<small>断点四件套 · 副作用不可重复 · 重跑与续跑的判据</small></span><span class="ko">→</span></a>
+    <a class="ka-topic-row" href="learn/d3/agent-modes/agent-trace/" data-no-popover="true"><span class="kn">03</span><span class="kt">运行轨迹记录：把一次长跑拆成可复查的每一步<small>span 树非对话副本 · 六样字段 · 分层采样、脱敏与两套保留期</small></span><span class="ko">→</span></a>
   </div>
   <div class="ka-topic-block">
     <h2><span>↗</span> 跨域依赖</h2>
